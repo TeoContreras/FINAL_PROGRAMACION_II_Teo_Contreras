@@ -138,5 +138,3 @@ Usé Claude (Anthropic) como asistente durante el desarrollo:
 - corregir errores ortograficos y hacer mas eficaz algunos comandos o con menos caracteres;
 - para corregir errores después de reorganizar los paquetes;
 - para armar el diagrama de clases y este documento.
-
-Revisé todo el código, pedí cambios donde no coincidía con lo que quería y puedo explicar y modificar cualquier parte en la defensa.
